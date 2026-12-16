@@ -137,6 +137,8 @@ n.b. that most/all paid QMS tools provide templates.
 
 - **[OpenRegulatory Templates](https://openregulatory.org/)**
   Community-driven open templates covering IEC 62304, ISO 14971, and ISO 13485. 🆓
+- **[Open FDA QMSR, Part 11, CSA & Annex 22 Validation Templates](https://github.com/opvia/open-qmsr-csa-templates)**
+  CC0 public-domain audit and validation workbooks covering FDA QMSR (21 CFR Part 820 / ISO 13485:2016) gap assessment with ISO 14971 risk integration, FDA CSA / GAMP 5 (2nd Ed) URS and risk-based testing, 21 CFR Part 11 & EU GMP Annex 11, and Draft EU GMP Annex 22 AI governance. 🆓
 
 <details>
 <summary>Unmaintained (archived, or no commits in 1+ year)</summary>
